@@ -12,9 +12,17 @@ dalvik-exchange --dex --min-sdk-version=26 --output=build/dex/classes.dex build/
 aapt package -f -M AndroidManifest.xml -S res -I $AJAR -F build/unsigned.apk
 (cd build/dex && aapt add ../unsigned.apk classes.dex >/dev/null)
 zipalign -f 4 build/unsigned.apk build/aligned.apk
-[ -f release.keystore ] || keytool -genkeypair -keystore release.keystore -storepass echowp-news -keypass echowp-news \
-  -alias newsflash -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=EchoWP Newsflash" >/dev/null 2>&1
-apksigner sign --ks release.keystore --ks-pass pass:echowp-news --key-pass pass:echowp-news \
+# Passwort des Signierschlüssels: aus der Umgebungsvariable KEYSTORE_PASS oder per Abfrage
+if [ -z "$KEYSTORE_PASS" ]; then
+  read -r -s -p "Passwort für release.keystore: " KEYSTORE_PASS || true
+  echo
+fi
+[ -n "$KEYSTORE_PASS" ] || { echo "Kein Passwort angegeben, Abbruch." >&2; exit 1; }
+export KEYSTORE_PASS
+[ -f release.keystore ] || keytool -genkeypair -keystore release.keystore -storepass:env KEYSTORE_PASS \
+  -keypass:env KEYSTORE_PASS -alias newsflash -keyalg RSA -keysize 2048 -validity 10000 \
+  -dname "CN=EchoWP Newsflash" >/dev/null 2>&1
+apksigner sign --ks release.keystore --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS \
   --min-sdk-version 26 --out EchoWP-Newsflash.apk build/aligned.apk
 apksigner verify --min-sdk-version 26 --verbose EchoWP-Newsflash.apk | head -5
 ls -la EchoWP-Newsflash.apk
