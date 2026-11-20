@@ -14,6 +14,12 @@ Android-Nachrichten-App (ab Android 8) im Stil einer klassischen News-App.
 - **Google Übersetzer** für fremdsprachige Schlagzeilen und Artikel
 - Benachrichtigungen bei wichtigen neuen Meldungen
 
+## App-Symbol
+
+Nach dem EchoWP Corporate Design: Elefant mit Echo-Bogen in Gelb #FFD400 auf Schwarz #0A0A0A, dazu eine kleine Zeitung als Produktzeichen (Bauweise wie EchoWP-Mail). Quellen und Generator unter [`design/`](design/), in der App als `res/drawable/ic_launcher_fg.xml` (Vordergrund) und `ic_launcher_mono.xml` (Android-13-Themensymbole).
+
+![Symbol](design/echowp-newsflash_symbol_rund_1024.png)
+
 ## Installieren
 
 Die fertige APK liegt unter [`apk/EchoWP-Newsflash.apk`](apk/EchoWP-Newsflash.apk). Auf dem Handy herunterladen, öffnen und bei Play Protect „Trotzdem installieren" wählen.
