@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Schatten und hintere Seiten der gefalteten Zeitung -->
+    <path android:fillColor="#33000000" android:pathData="M33,31h46v51h-46z" />
+    <path android:fillColor="#FFD9D3C4" android:pathData="M32,28h46v51h-46z" />
+    <!-- Titelseite -->
+    <path android:fillColor="#FFFBF8EF" android:pathData="M29,26h46v51h-46z" />
+    <!-- Zeitungskopf -->
+    <path android:fillColor="#FF16191D" android:pathData="M33,30h38v8h-38z" />
+    <group android:translateX="2.8">
+        <path android:fillColor="#FFFBF8EF" android:pathData="M39,32h1.1l1.9,2.6v-2.6h1v4h-1.1l-1.9,-2.6v2.6h-1zM45,32h3.2v0.9h-2.2v0.65h2v0.9h-2v0.65h2.2v0.9h-3.2zM49.6,32h1l0.6,2.5 0.7,-2.5h0.9l0.7,2.5 0.6,-2.5h1l-1.1,4h-1l-0.65,-2.3 -0.65,2.3h-1zM56.2,32h3.2v0.9h-2.2v0.65h2.2v2.45h-3.2v-0.9h2.2v-0.65h-2.2z" />
+    </group>
+    <path android:fillColor="#FFD0021B" android:pathData="M33,39.5h38v1.4h-38z" />
+    <!-- Schlagzeile -->
+    <path android:fillColor="#FF16191D" android:pathData="M33,43.5h38v3.4h-38zM33,48.4h26v3.4h-26z" />
+    <!-- Foto -->
+    <path android:fillColor="#FF8FA3B5" android:pathData="M33,54.5h18v14h-18z" />
+    <path android:fillColor="#FF5E7488" android:pathData="M33,68.5l6,-7 4,4 3,-3 5,6z" />
+    <path android:fillColor="#FFFFE9A8" android:pathData="M45.5,57.8a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0z" />
+    <!-- Textspalten -->
+    <path android:fillColor="#FF8A8F96" android:pathData="M53.5,54.5h17.5v1.5h-17.5zM53.5,57.6h17.5v1.5h-17.5zM53.5,60.7h17.5v1.5h-17.5zM53.5,63.8h17.5v1.5h-17.5zM53.5,66.9h12v1.5h-12zM33,70.6h38v1.5h-38zM33,73.6h30v1.5h-30z" />
+</vector>

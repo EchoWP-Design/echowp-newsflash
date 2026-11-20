@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1114</color>
+    <color name="card">#1A1E23</color>
+    <color name="bar">#14181D</color>
+    <color name="barText">#FFFFFF</color>
+    <color name="barTextDim">#8794A1</color>
+    <color name="accent">#FF5A66</color>
+    <color name="text">#ECEFF2</color>
+    <color name="text2">#9AA5B1</color>
+    <color name="chip">#262B31</color>
+    <color name="ki">#B79CFF</color>
+    <color name="imgbg">#262B31</color>
+    <color name="iconbg">#B5121B</color>
+</resources>
