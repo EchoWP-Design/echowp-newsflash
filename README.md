@@ -14,6 +14,10 @@ Android-Nachrichten-App (ab Android 8) im Stil einer klassischen News-App.
 - **Google Übersetzer** für fremdsprachige Schlagzeilen und Artikel
 - Benachrichtigungen bei wichtigen neuen Meldungen
 
+## Installieren
+
+Die fertige APK liegt unter [`apk/EchoWP-Newsflash.apk`](apk/EchoWP-Newsflash.apk). Auf dem Handy herunterladen, öffnen und bei Play Protect „Trotzdem installieren" wählen.
+
 ## Bauen
 
 Ohne Gradle, mit den Ubuntu-Paketen `aapt`, `dalvik-exchange`, `zipalign`, `apksigner`, `android-sdk-platform-23`:
