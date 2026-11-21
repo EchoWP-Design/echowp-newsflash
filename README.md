@@ -34,6 +34,17 @@ Ohne Gradle, mit den Ubuntu-Paketen `aapt`, `dalvik-exchange`, `zipalign`, `apks
 
 Das Skript fragt das Passwort des Signierschlüssels ab; alternativ vorher `export KEYSTORE_PASS=…` setzen. Ergebnis: `EchoWP-Newsflash.apk`. Der Signierschlüssel `release.keystore` ist bewusst **nicht** im Repository. Fehlt er, erzeugt `build.sh` einen neuen; eine damit signierte APK lässt sich aber nicht über die installierte Version aktualisieren.
 
+## Automatischer Build (GitHub Actions)
+
+Bei jeder Änderung am Quellcode baut `.github/workflows/build-apk.yml` die APK, signiert sie, führt die Tests aus und legt sie unter `apk/` ab (zusätzlich als Download im jeweiligen Lauf unter „Actions“). Manuell startbar über Actions → „APK bauen“ → „Run workflow“.
+
+Benötigte Secrets (Settings → Secrets and variables → Actions):
+
+| Name | Inhalt |
+|---|---|
+| `KEYSTORE_BASE64` | `release.keystore` als Base64-Text |
+| `KEYSTORE_PASS` | Passwort des Schlüssels |
+
 ## Tests
 
 Die Kernlogik (Feed-Parser, Themen, Ranking, Bezahlartikel, Briefing, Sport, Übersetzung) wird mit den Klassen in `test/` auf dem Rechner geprüft.
