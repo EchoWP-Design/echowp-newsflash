@@ -1,3 +1,5 @@
+<p align="center"><img src="branding/echowp-banner.png" alt="EchoWP" width="433"></p>
+
 # EchoWP-Newsflash
 
 Android-Nachrichten-App (ab Android 8) im Stil einer klassischen News-App.
