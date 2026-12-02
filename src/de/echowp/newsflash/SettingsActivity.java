@@ -306,7 +306,7 @@ public class SettingsActivity extends Activity {
             st.setText(s + (f.custom ? " · lange drücken zum Entfernen" : ""));
             st.setTextSize(11);
             boolean err = f.status != null && f.status.startsWith("Fehler");
-            st.setTextColor(getColor(err ? R.color.accent : R.color.text2));
+            st.setTextColor(getColor(err ? R.color.error : R.color.text2));
             st.setPadding(dp(32), 0, 0, dp(4));
             feedsBox.addView(st);
         }

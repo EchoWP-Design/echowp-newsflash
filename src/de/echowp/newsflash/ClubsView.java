@@ -279,7 +279,7 @@ public class ClubsView extends ScrollView {
                 }
                 card.addView(text(sb.toString(), 13, R.color.text2, false));
             }
-            if (d.error != null) card.addView(text("Teilweise veraltet: " + d.error, 11, R.color.accent, false));
+            if (d.error != null) card.addView(text("Teilweise veraltet: " + d.error, 11, R.color.error, false));
 
             // Meldungen zum Verein
             List<Article> news = newsFor(l, name);
@@ -432,7 +432,7 @@ public class ClubsView extends ScrollView {
         l.addView(text("Pro Liga ein Verein. Alle Wettbewerbe mit Vereinsbeteiligung werden berücksichtigt.",
                 12, R.color.text2, false));
         if (!errors.isEmpty())
-            l.addView(text("Nicht ladbar: " + errors + " – Internetverbindung prüfen.", 12, R.color.accent, false));
+            l.addView(text("Nicht ladbar: " + errors + " – Internetverbindung prüfen.", 12, R.color.error, false));
         final Map<String, Spinner> spinners = new HashMap<String, Spinner>();
         for (Sports.League lg : Sports.LEAGUES) {
             l.addView(text(lg.label, 13, R.color.text, true));

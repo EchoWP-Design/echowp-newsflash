@@ -16,5 +16,6 @@
     <color name="ki">#FFD400</color>
     <color name="kiText">#0A0A0A</color>
     <color name="imgbg">#262626</color>
+    <color name="error">#FF6B6B</color>
     <color name="iconbg">#0A0A0A</color>
 </resources>
