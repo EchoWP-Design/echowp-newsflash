@@ -84,3 +84,18 @@ jobs:
             git commit -m "APK $VER automatisch gebaut"
             git push
           fi
+
+      - name: Release anlegen bzw. aktualisieren
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(grep -o 'versionName="[^"]*"' AndroidManifest.xml | cut -d'"' -f2)
+          TAG="v$VER"
+          NOTES="EchoWP-Newsflash $VER – automatisch gebaut am $(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M') aus Commit ${GITHUB_SHA::7}: $(git log -1 --format=%s "$GITHUB_SHA")"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            # Gleiche Version neu gebaut: APK im bestehenden Release ersetzen
+            gh release upload "$TAG" EchoWP-Newsflash.apk --clobber
+            gh release edit "$TAG" --notes "$NOTES"
+          else
+            gh release create "$TAG" EchoWP-Newsflash.apk --title "EchoWP-Newsflash $VER" --notes "$NOTES" --target "$(git rev-parse HEAD)"
+          fi
