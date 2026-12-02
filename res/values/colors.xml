@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- EchoWP Corporate Design: Gelb #FFD400, Schwarz #0A0A0A.
+     Hell: schwarze Akzente, Kopfleiste Schwarz mit gelber Schrift (kein Gelb auf Weiß). -->
 <resources>
-    <color name="bg">#F1F2F4</color>
+    <color name="brand">#FFD400</color>
+    <color name="bg">#F3F3F1</color>
     <color name="card">#FFFFFF</color>
-    <color name="bar">#12263A</color>
-    <color name="barText">#FFFFFF</color>
-    <color name="barTextDim">#9FB2C4</color>
-    <color name="accent">#D0021B</color>
-    <color name="text">#15181C</color>
-    <color name="text2">#5F6B76</color>
-    <color name="chip">#E2E5E9</color>
-    <color name="ki">#6A3FB5</color>
-    <color name="imgbg">#DDE1E6</color>
+    <color name="bar">#0A0A0A</color>
+    <color name="barText">#FFD400</color>
+    <color name="barTextDim">#A8A8A8</color>
+    <color name="accent">#0A0A0A</color>
+    <color name="text">#0A0A0A</color>
+    <color name="text2">#5E5E5E</color>
+    <color name="chip">#E6E6E3</color>
+    <color name="chipSel">#0A0A0A</color>
+    <color name="chipSelText">#FFD400</color>
+    <color name="ki">#0A0A0A</color>
+    <color name="kiText">#FFD400</color>
+    <color name="imgbg">#E0E0DD</color>
     <color name="iconbg">#0A0A0A</color>
 </resources>

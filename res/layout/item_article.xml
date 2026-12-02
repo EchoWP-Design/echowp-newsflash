@@ -50,7 +50,7 @@
                     android:paddingRight="6dp"
                     android:paddingTop="2dp"
                     android:text="KI-INTERPRETATION"
-                    android:textColor="#FFFFFF"
+                    android:textColor="@color/kiText"
                     android:textSize="10sp"
                     android:textStyle="bold"
                     android:visibility="gone" />

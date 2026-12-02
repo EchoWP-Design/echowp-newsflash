@@ -618,7 +618,7 @@ public class MainActivity extends Activity {
         badge.setText("KI-INTERPRETATION");
         badge.setTextSize(10);
         badge.setTypeface(Typeface.DEFAULT_BOLD);
-        badge.setTextColor(0xFFFFFFFF);
+        badge.setTextColor(getColor(R.color.kiText));
         badge.setBackgroundResource(R.drawable.badge_ki);
         badge.setPadding(dp(6), dp(2), dp(6), dp(2));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
@@ -764,7 +764,7 @@ public class MainActivity extends Activity {
             tv.setTypeface(sel ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);
             cell.addView(tv);
             View line = new View(this);
-            line.setBackgroundColor(sel ? getColor(R.color.accent) : 0);
+            line.setBackgroundColor(sel ? getColor(R.color.brand) : 0);
             cell.addView(line, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(3)));
             cell.setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
@@ -800,7 +800,7 @@ public class MainActivity extends Activity {
             tv.setBackgroundResource(R.drawable.chip);
             boolean sel = id == null ? chip == null : id.equals(chip);
             tv.setSelected(sel);
-            tv.setTextColor(sel ? 0xFFFFFFFF : getColor(R.color.text));
+            tv.setTextColor(getColor(sel ? R.color.chipSelText : R.color.text));
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                     ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
             lp.setMargins(dp(3), 0, dp(3), 0);
