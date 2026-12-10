@@ -54,3 +54,7 @@ Die Kernlogik (Feed-Parser, Themen, Ranking, Bezahlartikel, Briefing, Sport, Üb
 ## Datenquellen
 
 RSS-Feeds der jeweiligen Medien, Google News (Suchfeeds), Open-Meteo (Wetter), ESPN (inoffizielle Sport-Schnittstelle), Google Übersetzer (inoffizielle Schnittstelle).
+
+## Lizenz
+
+MIT, siehe [`LICENSE`](LICENSE).
