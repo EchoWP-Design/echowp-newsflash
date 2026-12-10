@@ -69,6 +69,7 @@ jobs:
         with:
           name: EchoWP-Newsflash
           path: EchoWP-Newsflash.apk
+          retention-days: 2
 
       - name: APK im Repository ablegen
         run: |
