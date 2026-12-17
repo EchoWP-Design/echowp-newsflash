@@ -188,6 +188,25 @@ public class SettingsActivity extends Activity {
         });
         box.addView(reset);
 
+        // --- App-Version ---
+        header("App-Version");
+        String ver = "?";
+        try {
+            ver = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+        } catch (Exception e) {
+            // bleibt "?"
+        }
+        hint("Installiert: EchoWP-Newsflash " + ver + ". Beim Start prüft die App höchstens einmal am Tag, "
+                + "ob es eine neue Version gibt, und bietet sie zum Herunterladen an.");
+        Button upd = new Button(this);
+        upd.setText("Nach Updates suchen");
+        upd.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                Updater.pruefen(SettingsActivity.this, true);
+            }
+        });
+        box.addView(upd);
+
         // --- Quellen ---
         header("Quellen");
         hint("Nur frei zugängliche RSS-/Atom-Feeds. Der Status zeigt das Ergebnis des letzten Abrufs; "
