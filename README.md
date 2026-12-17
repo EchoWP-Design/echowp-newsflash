@@ -14,6 +14,7 @@ Android-Nachrichten-App (ab Android 8) im Stil einer klassischen News-App.
 - **Morgenbriefing um 06:00 Uhr** mit Sprachausgabe: Wetter (Standort, Mühlacker, Dornstadt; Open-Meteo) und die fünf wichtigsten Schlagzeilen der Nacht
 - **Meine Vereine:** je ein Favorit für Bundesliga, 2. Bundesliga, NFL, NHL, MLB; Tabellenplatz, Spiele in allen Wettbewerben, Live-Ergebnisse, Vereinsnews (Fußball: kicker)
 - **Google Übersetzer** für fremdsprachige Schlagzeilen und Artikel
+- **Update-Hinweis (ab 1.3):** prüft beim Start höchstens einmal am Tag die GitHub-Releases und bietet die neue APK zum Herunterladen an; in den Einstellungen „Nach Updates suchen“
 - Benachrichtigungen bei wichtigen neuen Meldungen
 
 ## App-Symbol

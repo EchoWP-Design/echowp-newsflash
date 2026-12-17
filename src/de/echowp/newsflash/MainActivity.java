@@ -95,6 +95,7 @@ public class MainActivity extends Activity {
             tab = b.getInt("tab", 0);
             chip = b.getString("chip");
         }
+        else Updater.pruefen(this, false);
 
         list = (ListView) findViewById(R.id.list);
         tabsView = (LinearLayout) findViewById(R.id.tabs);
